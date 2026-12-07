@@ -10,7 +10,7 @@ This repository is my first GitHub project, created as part of a class assignmen
 - **Name:** Nishok
 - **Department:** Electronics and Communication Engineering (ECE)
 - **College:** SKCET
-- **Register Number:** [your register number]
+- **Register Number:** 26EC273
 
 ## Files
 - `addition.py`: takes two numbers as input and prints their sum
