@@ -1,1 +1,4 @@
 # PP-Assignement
+NAME: Nishok C M R
+DEPARTMENT: ECE
+COLLEGE: SKCET
